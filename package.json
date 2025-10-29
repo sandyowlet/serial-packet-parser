@@ -1,6 +1,6 @@
 {
   "name": "serial-packet-parser",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "A serial packet parser library for TypeScript.",
   "type": "module",
   "license": "MIT",
