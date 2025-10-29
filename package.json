@@ -30,6 +30,7 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
+    "@changesets/cli": "^2.29.7",
     "@types/node": "^24.9.1",
     "bumpp": "^10.3.1",
     "tsdown": "^0.15.9",
